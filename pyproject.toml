@@ -1,0 +1,12 @@
+[project]
+name = "model_trader"
+version = "0.1.0"
+description = "Lumibot trading bot using Alpaca for data and IBKR for execution"
+dependencies = [
+    "lumibot",
+    "alpaca-py",
+    "ibapi",
+    "pandas",
+    "scikit-learn",
+    "python-dotenv"
+]
