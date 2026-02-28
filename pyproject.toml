@@ -7,6 +7,8 @@ dependencies = [
     "alpaca-py",
     "ibapi",
     "pandas",
+    "lxml",
     "scikit-learn",
-    "python-dotenv"
+    "python-dotenv",
+    "joblib"
 ]
